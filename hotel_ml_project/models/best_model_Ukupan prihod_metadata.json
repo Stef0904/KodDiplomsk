@@ -1,0 +1,65 @@
+{
+  "target": "Ukupan prihod",
+  "feature_strategy": "B_time_only_no_lags",
+  "fourier_order": 2,
+  "best_model": "RandomForest",
+  "selected_by": "min_RMSE_on_holdout",
+  "holdout_test_size_months": 12,
+  "walk_forward_min_train_size": 12,
+  "trained_on_rows": 26,
+  "feature_columns": [
+    "Godina",
+    "month_num",
+    "t",
+    "month_sin",
+    "month_cos",
+    "month_sin_2",
+    "month_cos_2"
+  ],
+  "created_at": "2026-02-17T15:42:46",
+  "tuning": {
+    "LinearRegression": {
+      "best_params": {},
+      "walk_forward_metrics": {
+        "MAE": 280500.08281692246,
+        "RMSE": 334582.41672436334,
+        "MAPE_%": 18.67874922054707,
+        "R2": 0.8087763265385655
+      }
+    },
+    "RandomForest": {
+      "best_params": {
+        "model__max_depth": 6,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 200
+      },
+      "walk_forward_metrics": {
+        "MAE": 403973.18828688946,
+        "RMSE": 448917.1958377514,
+        "MAPE_%": 23.28791532121063,
+        "R2": 0.65575478511795
+      }
+    },
+    "SVR": {
+      "best_params": {
+        "model__C": 100.0,
+        "model__epsilon": 0.05,
+        "model__gamma": "auto"
+      },
+      "walk_forward_metrics": {
+        "MAE": 866412.2563011349,
+        "RMSE": 1001218.7045797588,
+        "MAPE_%": 40.62945344943588,
+        "R2": -0.7123531542989254
+      }
+    }
+  },
+  "metrics_on_holdout": {
+    "MAE": 463550.25841636007,
+    "RMSE": 509590.857403319,
+    "MAPE_%": 31.372521585005874,
+    "R2": 0.57881410820666,
+    "Tuned": true
+  },
+  "saved_model_path": "C:\\Users\\Korisnik\\Desktop\\DilpomskiStefanScekic\\KodDiplomsk\\hotel_ml_project\\models\\best_model_Ukupan prihod.joblib"
+}

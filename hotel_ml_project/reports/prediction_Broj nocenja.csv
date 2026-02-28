@@ -1,0 +1,2 @@
+date,target,predicted_nights,adr_input,predicted_revenue,model
+2020-02-01,Broj nocenja,15370.174,75.0,1152763.05,RandomForest

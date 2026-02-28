@@ -1,0 +1,65 @@
+{
+  "target": "Broj nocenja",
+  "feature_strategy": "B_time_only_no_lags",
+  "fourier_order": 2,
+  "best_model": "RandomForest",
+  "selected_by": "min_RMSE_on_holdout",
+  "holdout_test_size_months": 12,
+  "walk_forward_min_train_size": 12,
+  "trained_on_rows": 26,
+  "feature_columns": [
+    "Godina",
+    "month_num",
+    "t",
+    "month_sin",
+    "month_cos",
+    "month_sin_2",
+    "month_cos_2"
+  ],
+  "created_at": "2026-02-17T16:52:35",
+  "tuning": {
+    "LinearRegression": {
+      "best_params": {},
+      "walk_forward_metrics": {
+        "MAE": 1849.4231894711925,
+        "RMSE": 2299.6682009212786,
+        "MAPE_%": 10.536006201310851,
+        "R2": 0.4950438618987696
+      }
+    },
+    "RandomForest": {
+      "best_params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 500
+      },
+      "walk_forward_metrics": {
+        "MAE": 1776.4784285714284,
+        "RMSE": 2115.0664156460903,
+        "MAPE_%": 10.103749701344492,
+        "R2": 0.5728589465864322
+      }
+    },
+    "SVR": {
+      "best_params": {
+        "model__C": 100.0,
+        "model__epsilon": 0.05,
+        "model__gamma": "auto"
+      },
+      "walk_forward_metrics": {
+        "MAE": 3655.8251812826015,
+        "RMSE": 3816.142018477525,
+        "MAPE_%": 20.651263235465038,
+        "R2": -0.39050435424128516
+      }
+    }
+  },
+  "metrics_on_holdout": {
+    "MAE": 1901.4253333333336,
+    "RMSE": 2223.856278889743,
+    "MAPE_%": 10.853238176952718,
+    "R2": 0.5819451556552755,
+    "Tuned": true
+  },
+  "saved_model_path": "C:\\Users\\Korisnik\\Desktop\\DilpomskiStefanScekic\\KodDiplomsk\\hotel_ml_project\\models\\best_model_Broj nocenja.joblib"
+}

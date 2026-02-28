@@ -1,0 +1,6 @@
+Predikcija za target='Broj nocenja'
+Datum: 2020-02-01 00:00:00
+Model: RandomForest
+Predviđen broj noćenja: 15,370.17
+Uneseni ADR: 75.00
+Prognozirani prihod: 1,152,763.05

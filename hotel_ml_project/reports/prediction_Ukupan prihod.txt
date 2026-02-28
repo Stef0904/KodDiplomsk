@@ -1,0 +1,4 @@
+Predikcija za target='Ukupan prihod'
+Datum: 2020-02-01 00:00:00
+Model: RandomForest
+Predviđena vrijednost: 1731650.2808
